@@ -22,7 +22,6 @@ else
         --enable-libass \
         --enable-libfreetype \
         --enable-libopus \
-        --enable-libpng \
         --enable-openssl \
         --enable-zlib \
         --prefix="$HOME/opt/ffmpeg"
